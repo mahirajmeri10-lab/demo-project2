@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Our Menu</title>
+    <style>
+        body {
+            margin: 0px;
+            padding: 0px;
+            font-family: Arial;
+            background-color: lightyellow;
+        }
+
+        header {
+            background-color: brown;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav {
+            background-color: salmon;
+            text-align: center;
+            padding: 0;
+        }
+
+        nav a {
+            display: inline-block;
+            color: white;
+            text-decoration: none;
+            padding: 15px 30px;
+            background-color: lightsalmon;
+            margin: 5px;
+        }
+
+        nav a:hover {
+            background-color: darkred;
+        }
+
+        #restaurant-video {
+            text-align: center;
+            margin: 30px;
+            position: relative;
+        }
+
+        #restaurant-video video {
+            width: 80%;
+            max-width:1000px;
+            height: 563px;
+            border: 3px solid darkred;
+            border-radius: 10px;
+            padding:0;
+        }
+
+        #container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        #menu-section {
+            background-color: white;
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 10px;
+            border: 2px solid darkred;
+        }
+
+        #section-title {
+            color: red;
+            font-size: 32px;
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 3px solid black;
+            padding-bottom: 10px;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 25px;
+            padding: 10px;
+        }
+
+        .menu-item {
+            background-color: white;
+            border: 2px solid lightgray;
+            border-radius: 10px;
+        }
+
+        .menu-item-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .menu-item-content {
+            padding: 15px;
+        }
+
+        .dish-name {
+            color: red;
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        .dish-description {
+            color: gray;
+            font-size: 14px;
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+
+        .dish-price {
+            color: red;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        #booking-section {
+            background-color: white;
+            padding: 40px;
+            text-align: center;
+            margin: 40px;
+            border-radius: 10px;
+            border: 2px solid darkred;
+        }
+
+        #booking-section h2 {
+            color: red;
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+
+        #app-logos {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        #app-logos img {
+            width: 150px;
+            height: 150px;
+            border: 2px solid red;
+            border-radius: 10px;
+        }
+
+        #app-logos img:hover {
+            background-color: salmon;
+        }
+
+        .book {
+            background-color: darkred;
+            color: white;
+            padding: 15px 40px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 18px;
+            display: inline-block;
+            margin-top: 20px;
+        }
+
+        .book:hover {
+            background-color: darkorange;
+        }
+
+        footer {
+            background-color: brown;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+        }
+
+        footer img {
+            width: 100px;
+            height: 100px;
+        }
+
+        footer p {
+            margin-bottom:20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>OUR INTERIOR & MENU</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="menu.html">MENU</a>
+        <a href="about.html">ABOUT US</a>
+        <a href="contact.html">CONTACT US</a>
+    </nav>
+
+    <div id="restaurant-video">
+        <video src="video.mp4" hide-controls autoplay muted loop></video>
+    </div>
+
+    <div id="container">
+        <div id="menu-section">
+            <h2 id="section-title">INDIAN CUISINE</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <img src="menu-img1.jpg" alt="Paneer Butter Masala" class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="dish-name">Paneer Butter Masala</div>
+                        <div class="dish-description">Cottage cheese in rich creamy tomato gravy</div>
+                        <div class="dish-price">₹280</div>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <img src="menu-img2.jpg" alt="Dal Makhani" class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="dish-name">Dal Makhani</div>
+                        <div class="dish-description">Black lentils cooked in butter and cream</div>
+                        <div class="dish-price">₹220</div>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <img src="menu-img3.jpg" alt="Palak Paneer" class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="dish-name">Palak Paneer</div>
+                        <div class="dish-description">Cottage cheese in spinach gravy</div>
+                        <div class="dish-price">₹260</div>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <img src="menu-img4.jpg" alt="Chole Bhature" class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="dish-name">Chole Bhature</div>
+                        <div class="dish-description">Spicy chickpeas with fried bread</div>
+                        <div class="dish-price">₹180</div>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <img src="menu-img5.jpg" alt="Veg Biryani" class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="dish-name">Veg Biryani</div>
+                        <div class="dish-description">Fragrant rice with mixed vegetables and spices</div>
+                        <div class="dish-price">₹250</div>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <img src="menu-img6.jpg" alt="Aloo Gobi" class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="dish-name">Aloo Gobi</div>
+                        <div class="dish-description">Potato and cauliflower curry</div>
+                        <div class="dish-price">₹200</div>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <img src="menu-img7.jpg" alt="Rajma Chawal" class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="dish-name">Rajma Chawal</div>
+                        <div class="dish-description">Red kidney beans curry with rice</div>
+                        <div class="dish-price">₹190</div>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <img src="menu-img8.jpg" alt="Malai Kofta" class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="dish-name">Malai Kofta</div>
+                        <div class="dish-description">Fried potato balls in creamy gravy</div>
+                        <div class="dish-price">₹270</div>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <img src="menu-img9.jpg" alt="Paneer Tikka" class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="dish-name">Paneer Tikka</div>
+                        <div class="dish-description">Grilled cottage cheese with spices</div>
+                        <div class="dish-price">₹290</div>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <img src="menu-img10.jpg" alt="Mix Veg Curry" class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="dish-name">Mix Veg Curry</div>
+                        <div class="dish-description">Assorted vegetables in spicy gravy</div>
+                        <div class="dish-price">₹210</div>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <img src="kadaai-paneer.jpg" alt="Kadai Paneer" class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="dish-name">Kadai Paneer</div>
+                        <div class="dish-description">Cottage cheese cooked with bell peppers in spicy gravy</div>
+                        <div class="dish-price">₹270</div>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <img src="butter-chicken.jpg" alt="Butter Chicken" class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="dish-name">Butter Chicken</div>
+                        <div class="dish-description">Tender chicken in rich buttery tomato sauce</div>
+                        <div class="dish-price">₹320</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="menu-section">
+            <h2 id="section-title">CHINESE CUISINE</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <img src="menu-img11.jpg" alt="Veg Manchurian" class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="dish-name">Veg Manchurian</div>
+                        <div class="dish-description">Fried vegetable balls in tangy sauce</div>
+                        <div class="dish-price">₹240</div>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <img src="menu-img12.jpg" alt="Hakka Noodles" class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="dish-name">Hakka Noodles</div>
+                        <div class="dish-description">Stir-fried noodles with vegetables</div>
+                        <div class="dish-price">₹200</div>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <img src="menu-img13.jpg" alt="Fried Rice" class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="dish-name">Fried Rice</div>
+                        <div class="dish-description">Rice tossed with vegetables and sauces</div>
+                        <div class="dish-price">₹190</div>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <img src="menu-img14.jpg" alt="Chilli Paneer" class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="dish-name">Chilli Paneer</div>
+                        <div class="dish-description">Cottage cheese in spicy Chinese sauce</div>
+                        <div class="dish-price">₹260</div>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <img src="menu-img15.jpg" alt="Spring Rolls" class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="dish-name">Spring Rolls</div>
+                        <div class="dish-description">Crispy rolls with vegetable filling</div>
+                        <div class="dish-price">₹180</div>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <img src="menu-img16.jpg" alt="Szechuan Noodles" class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="dish-name">Szechuan Noodles</div>
+                        <div class="dish-description">Spicy noodles with vegetables</div>
+                        <div class="dish-price">₹220</div>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <img src="menu-img17.jpg" alt="Hot & Sour Soup" class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="dish-name">Hot & Sour Soup</div>
+                        <div class="dish-description">Spicy and tangy vegetable soup</div>
+                        <div class="dish-price">₹150</div>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <img src="menu-img18.jpg" alt="Sweet Corn Soup" class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="dish-name">Sweet Corn Soup</div>
+                        <div class="dish-description">Creamy corn soup</div>
+                        <div class="dish-price">₹140</div>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <img src="veg-momos.jpg" alt="Veg Momos" class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="dish-name">Veg Momos</div>
+                        <div class="dish-description">Steamed dumplings with vegetable filling</div>
+                        <div class="dish-price">₹160</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+		
+        <div id="menu-section">
+            <h2 id="section-title">BREADS</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <img src="menu-img19.jpg" alt="Butter Naan" class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="dish-name">Butter Naan</div>
+                        <div class="dish-description">Soft bread with butter</div>
+                        <div class="dish-price">₹50</div>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <img src="menu-img20.jpg" alt="Garlic Naan" class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="dish-name">Garlic Naan</div>
+                        <div class="dish-description">Naan topped with garlic</div>
+                        <div class="dish-price">₹60</div>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <img src="menu-img21.jpg" alt="Roti" class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="dish-name">Roti</div>
+                        <div class="dish-description">Whole wheat flatbread</div>
+                        <div class="dish-price">₹30</div>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <img src="menu-img22.jpg" alt="Paratha" class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="dish-name">Paratha</div>
+                        <div class="dish-description">Layered flatbread</div>
+                        <div class="dish-price">₹40</div>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <img src="tandoori-roti.jpg" alt="Tandoori Roti" class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="dish-name">Tandoori Roti</div>
+                        <div class="dish-description">Whole wheat bread from tandoor</div>
+                        <div class="dish-price">₹35</div>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <img src="cheese-nan.jpg" alt="Cheese Naan" class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="dish-name">Cheese Naan</div>
+                        <div class="dish-description">Naan stuffed with cheese</div>
+                        <div class="dish-price">₹80</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="menu-section">
+            <h2 id="section-title">DESSERTS</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <img src="menu-img23.jpg" alt="Gulab Jamun" class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="dish-name">Gulab Jamun</div>
+                        <div class="dish-description">Sweet milk dumplings in syrup</div>
+                        <div class="dish-price">₹100</div>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <img src="menu-img24.jpg" alt="Rasmalai" class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="dish-name">Rasmalai</div>
+                        <div class="dish-description">Cottage cheese in sweetened milk</div>
+                        <div class="dish-price">₹120</div>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <img src="menu-img25.jpg" alt="Kheer" class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="dish-name">Kheer</div>
+                        <div class="dish-description">Rice pudding</div>
+                        <div class="dish-price">₹90</div>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <img src="menu-img26.jpg" alt="Gajar Halwa" class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="dish-name">Gajar Halwa</div>
+                        <div class="dish-description">Carrot dessert with nuts</div>
+                        <div class="dish-price">₹110</div>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <img src="menu-img27.jpg" alt="Ice Cream" class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="dish-name">Ice Cream</div>
+                        <div class="dish-description">Assorted flavors</div>
+                        <div class="dish-price">₹80</div>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <img src="jalebi.jpg" alt="Jalebi" class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="dish-name">Jalebi</div>
+                        <div class="dish-description">Crispy sweet spirals in sugar syrup</div>
+                        <div class="dish-price">₹90</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="booking-section">
+        <h2>Order Now or Book Your Table!</h2>
+        <p>You can order delicious food online or reserve your table</p>
+        
+        <div id="app-logos">
+            <a href="https://www.swiggy.com/city/ahmedabad/order-online">
+                <img src="swiggy.png" alt="Swiggy">
+            </a>
+            <a href="https://www.zomato.com/ahmedabad/delivery">
+                <img src="zomato.png" alt="Zomato">
+            </a>
+        </div>
+        
+        <p>
+            <a href="contact.html" class="book">Book Your Table</a>
+        </p>
+    </div>
+
+    <footer>
+        <img src="logo-2.png" alt="Company Logo">
+        <p>&copy; 2025 Spice Restaurant. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
